@@ -1,0 +1,56 @@
+# =========================
+# Python and Virtual Environment
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+*.sqlite3
+*.db
+.DS_Store
+.env
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# =========================
+# IDE / Editor / System Files
+# =========================
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.swp
+*.bak
+*.tmp
+*.old
+*.orig
+
+# =========================
+# Build and Packaging
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+*.spec
+
+
+# =========================
+# Logs
+# =========================
+logs/
+*.out
+*.err
+
+# =========================
+# Miscellaneous
+# =========================
+*.tar
+*.gz
+*.bak
+*.tmp
+*.cache
